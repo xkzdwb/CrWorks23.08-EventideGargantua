@@ -152,13 +152,6 @@ python tools/build.py
 - 桌面帧率在无头 Edge 环境中实测约 `73–163 FPS`（V2.1 长盘面开销更高，随机器负载与 GPU 波动）；页面不锁帧。
 - 验收脚本：`python tools/capture.py Eventide.html`、`python tools/capture.py V2-Gargantua.html`、`python tools/capture.py V2.1-Gargantua.html`、`python tools/capture_mobile.py Eventide.html`、`python tools/capture_mobile.py V2-Gargantua.html`、`python tools/capture_mobile.py V2.1-Gargantua.html`。脚本使用 Playwright + Edge；没有 Playwright 时不影响直接打开 HTML。
 
-![V1 主视图](preview.png)
-
-![V2 主视图](preview-v2.png)
-
-![V2 侧视](preview-v2-edge.png)
-
-![V2.1 主视图](preview-v21.png)
 
 ## 第三方许可
 
